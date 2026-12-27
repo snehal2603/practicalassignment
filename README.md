@@ -1,2 +1,9 @@
-# practicalassignment
-A Python-based Student &amp; Internship Management System developed using a Command Line Interface (CLI). This project allows users to register, view, update, delete, and search student records, manage internship registrations, track attendance, and maintain student marks and performance. 
+# Practical Tasks
+
+Run each program from the project root, for example:
+
+```bash
+python practical_tasks/task01_personal_info.py
+```
+
+These programs are separate demonstrations of the 13 practical tasks in the assignment.

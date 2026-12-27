@@ -1,0 +1,11 @@
+[
+    {
+        "student_id": "101",
+        "name": "qwerty",
+        "email": "qwerty@gmail.com",
+        "phone": "1234678890",
+        "course": "cs",
+        "year": 3,
+        "created_on": "2026-12-27"
+    }
+]
